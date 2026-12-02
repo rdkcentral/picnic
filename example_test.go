@@ -10,7 +10,7 @@ import (
 	"net"
 	"net/http"
 
-	"github.com/xmidt-org/picnic"
+	"github.com/rdkcentral/picnic"
 )
 
 // Send an HTTPS request out a specific interface. picnic governs only the TCP

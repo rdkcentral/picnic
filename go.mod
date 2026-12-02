@@ -1,3 +1,3 @@
-module github.com/xmidt-org/picnic
+module github.com/rdkcentral/picnic
 
 go 1.26.5
