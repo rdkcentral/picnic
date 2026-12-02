@@ -23,7 +23,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/xmidt-org/picnic"
+	"github.com/rdkcentral/picnic"
 )
 
 func main() {

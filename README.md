@@ -1,11 +1,15 @@
 # picnic
 
-[![Build Status](https://github.com/xmidt-org/picnic/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/picnic/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/xmidt-org/picnic/branch/main/graph/badge.svg?token=tWY4sd44iI)](https://codecov.io/gh/xmidt-org/picnic/tree/main)
-[![Go Report Card](https://goreportcard.com/badge/github.com/xmidt-org/picnic)](https://goreportcard.com/report/github.com/xmidt-org/picnic)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/picnic/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/picnic.svg)](https://github.com/xmidt-org/picnic/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/picnic)](https://pkg.go.dev/github.com/xmidt-org/picnic)
+[![Build Status](https://github.com/rdkcentral/picnic/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/picnic/actions/workflows/ci.yml)
+[![Go Report Card](https://goreportcard.com/badge/github.com/rdkcentral/picnic)](https://goreportcard.com/report/github.com/rdkcentral/picnic)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/picnic/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/picnic.svg)](https://github.com/rdkcentral/picnic/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/picnic)](https://pkg.go.dev/github.com/rdkcentral/picnic)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/picnic](https://github.com/xmidt-org/picnic).
+> The Go module path is now `github.com/rdkcentral/picnic`. To migrate, change
+> imports of `github.com/xmidt-org/picnic` to `github.com/rdkcentral/picnic`.
 
 **pic**k **NIC** — bind sockets to a specific local network interface,
 cross-platform, with **zero dependencies**.
